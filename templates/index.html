@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendario Escolar · Instituto Cumbres de Cóndores Poniente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo Instituto Cumbres de Cóndores Poniente" class="logo-corner">
+
+  <div class="eyebrow">Instituto Cumbres de Cóndores Poniente</div>
+  <h1>📅 Calendario Escolar 2026</h1>
+  <p class="subtitle">Busca una fecha o un mes para ver convivencias, salidas pedagógicas, feriados y celebraciones del año.</p>
+
+  <div class="shell">
+    <div class="search-row">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a9bb8" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="text" placeholder="Buscar eventos...">
+        <button class="clear-btn" id="clearBtn">✕ Limpiar</button>
+      </div>
+      <button class="go-btn" id="goBtn">→</button>
+    </div>
+
+    <div class="main-grid">
+      <div class="calendar-card">
+        <div class="cal-title" id="calTitle">Marzo 2026</div>
+        <div class="weekdays">
+          <div>L</div><div>M</div><div>M</div><div>J</div><div>V</div><div>S</div><div>D</div>
+        </div>
+        <div class="days" id="daysGrid"></div>
+      </div>
+
+      <div class="details-card">
+        <div class="details-eyebrow">Detalles de la fecha</div>
+        <div class="details-date" id="detailsDate">Selecciona un día</div>
+        <div class="details-body" id="detailsBody">
+          <div class="details-placeholder">Haz clic en una fecha del calendario o búscala arriba para ver los detalles aquí.</div>
+        </div>
+        <button class="close-btn" id="closeBtn">Cerrar</button>
+      </div>
+    </div>
+
+    <div class="nav-row">
+      <button class="nav-btn" id="prevBtn">‹ Mes anterior</button>
+      <button class="nav-btn" id="nextBtn">Mes siguiente ›</button>
+    </div>
+  </div>
+
+  <footer>Calendario escolar interno · Año 2026 · Instituto Cumbres de Cóndores Poniente</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
