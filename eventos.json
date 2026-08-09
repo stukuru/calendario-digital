@@ -1,110 +1,110 @@
 {
-  "0-23": {
-    "title": "Aniversario del colegio",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Celebración anual con actividades artísticas y deportivas."
-  },
-  "0-3": {
-    "title": "Feria de ciencias y artes",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Exposición de proyectos elaborados por los estudiantes."
-  },
-  "1-16": {
+  "0-26": {
     "title": "Celebración de Fiestas Patrias",
     "time": "10:00 AM",
     "location": "Multicancha",
     "desc": "Actividades tradicionales, bailes típicos y gastronomía chilena."
   },
-  "1-24": {
-    "title": "Feriado",
-    "time": "Todo el día",
-    "location": "—",
-    "desc": "No hay clases."
-  },
-  "2-25": {
-    "title": "Convivencia de curso",
-    "time": "10:00 AM",
-    "location": "Patio central",
-    "desc": "Actividad recreativa para fortalecer la integración entre estudiantes."
-  },
-  "2-27": {
-    "title": "Aniversario del colegio",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Celebración anual con actividades artísticas y deportivas."
-  },
-  "3-27": {
-    "title": "Salida pedagógica",
-    "time": "10:00 AM",
-    "location": "Por confirmar",
-    "desc": "Visita educativa relacionada con la unidad curricular del mes."
-  },
-  "3-4": {
-    "title": "Reunión de apoderados",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Encuentro informativo con las familias del colegio."
-  },
-  "4-17": {
-    "title": "Reunión de apoderados",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Encuentro informativo con las familias del colegio."
-  },
-  "5-23": {
-    "title": "Reunión de apoderados",
-    "time": "10:00 AM",
-    "location": "Gimnasio",
-    "desc": "Encuentro informativo con las familias del colegio."
-  },
-  "6-31": {
+  "1-25": {
     "title": "Feria de ciencias y artes",
     "time": "10:00 AM",
     "location": "Gimnasio",
     "desc": "Exposición de proyectos elaborados por los estudiantes."
   },
-  "7-2": {
-    "title": "Salida pedagógica",
-    "time": "10:00 AM",
-    "location": "Por confirmar",
-    "desc": "Visita educativa relacionada con la unidad curricular del mes."
-  },
-  "8-12": {
-    "title": "Convivencia de curso",
-    "time": "10:00 AM",
-    "location": "Patio central",
-    "desc": "Actividad recreativa para fortalecer la integración entre estudiantes."
-  },
-  "8-19": {
-    "title": "Reunión de apoderados",
+  "2-1": {
+    "title": "Feria de ciencias y artes",
     "time": "10:00 AM",
     "location": "Gimnasio",
-    "desc": "Encuentro informativo con las familias del colegio."
+    "desc": "Exposición de proyectos elaborados por los estudiantes."
   },
-  "9-18": {
+  "3-2": {
+    "title": "Feria de ciencias y artes",
+    "time": "10:00 AM",
+    "location": "Gimnasio",
+    "desc": "Exposición de proyectos elaborados por los estudiantes."
+  },
+  "3-3": {
     "title": "Aniversario del colegio",
     "time": "10:00 AM",
     "location": "Gimnasio",
     "desc": "Celebración anual con actividades artísticas y deportivas."
   },
-  "10-23": {
+  "4-24": {
+    "title": "Feriado",
+    "time": "Todo el día",
+    "location": "—",
+    "desc": "No hay clases."
+  },
+  "4-20": {
     "title": "Salida pedagógica",
     "time": "10:00 AM",
     "location": "Por confirmar",
     "desc": "Visita educativa relacionada con la unidad curricular del mes."
   },
-  "11-27": {
-    "title": "Salida pedagógica",
+  "5-19": {
+    "title": "Celebración de Fiestas Patrias",
     "time": "10:00 AM",
-    "location": "Por confirmar",
-    "desc": "Visita educativa relacionada con la unidad curricular del mes."
+    "location": "Multicancha",
+    "desc": "Actividades tradicionales, bailes típicos y gastronomía chilena."
   },
-  "11-3": {
+  "6-2": {
     "title": "Reunión de apoderados",
     "time": "10:00 AM",
     "location": "Gimnasio",
     "desc": "Encuentro informativo con las familias del colegio."
+  },
+  "6-28": {
+    "title": "Salida pedagógica",
+    "time": "10:00 AM",
+    "location": "Por confirmar",
+    "desc": "Visita educativa relacionada con la unidad curricular del mes."
+  },
+  "7-9": {
+    "title": "Salida pedagógica",
+    "time": "10:00 AM",
+    "location": "Por confirmar",
+    "desc": "Visita educativa relacionada con la unidad curricular del mes."
+  },
+  "7-4": {
+    "title": "Salida pedagógica",
+    "time": "10:00 AM",
+    "location": "Por confirmar",
+    "desc": "Visita educativa relacionada con la unidad curricular del mes."
+  },
+  "8-21": {
+    "title": "Feriado",
+    "time": "Todo el día",
+    "location": "—",
+    "desc": "No hay clases."
+  },
+  "9-22": {
+    "title": "Feria de ciencias y artes",
+    "time": "10:00 AM",
+    "location": "Gimnasio",
+    "desc": "Exposición de proyectos elaborados por los estudiantes."
+  },
+  "9-2": {
+    "title": "Salida pedagógica",
+    "time": "10:00 AM",
+    "location": "Por confirmar",
+    "desc": "Visita educativa relacionada con la unidad curricular del mes."
+  },
+  "10-13": {
+    "title": "Feriado",
+    "time": "Todo el día",
+    "location": "—",
+    "desc": "No hay clases."
+  },
+  "10-3": {
+    "title": "Convivencia de curso",
+    "time": "10:00 AM",
+    "location": "Patio central",
+    "desc": "Actividad recreativa para fortalecer la integración entre estudiantes."
+  },
+  "11-16": {
+    "title": "Aniversario del colegio",
+    "time": "10:00 AM",
+    "location": "Gimnasio",
+    "desc": "Celebración anual con actividades artísticas y deportivas."
   }
 }

@@ -7,7 +7,7 @@ const EVENTOS = {
   "0-30": { title:"Reunión de apoderados", time:"18:30 PM", location:"Gimnasio", desc:"Presentación del equipo directivo y del calendario del año." },
   "1-14": { title:"Convivencia de inicio de año", time:"11:00 AM", location:"Patio techado", desc:"Actividad recreativa para fomentar la integración entre cursos." },
   "1-27": { title:"Feriado: Día de la Fundación", time:"Todo el día", location:"—", desc:"No hay clases. Feriado regional." },
-  "2-20": { title:"Salida pedagógica: Museo de Historia Natural", time:"08:30 AM", location:"Museo de Historia Natural", desc:"Visita guiada para 5° y 6° básico como parte de la unidad de Ciencias." },
+  "2-20": { title:"Salida pedagógica: Museo de Historia Natural", time:"08:30 AM", location:"Museo de Historia Natural", desc:"Visita guiada como parte de la unidad de Ciencias." },
   "3-1":  { title:"Feriado: Viernes Santo", time:"Todo el día", location:"—", desc:"No hay clases. Feriado religioso." },
   "3-17": { title:"Aniversario del colegio", time:"10:00 AM", location:"Gimnasio", desc:"Celebración de los 45 años del colegio con presentaciones artísticas y deportivas." },
   "4-1":  { title:"Feriado: Día del Trabajador", time:"Todo el día", location:"—", desc:"No hay clases." },
